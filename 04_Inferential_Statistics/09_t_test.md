@@ -2,6 +2,8 @@
 
 ## When to Use T-Test
 
+> **Where to apply:** Testing if a small sample of 15 patients shows significant blood pressure reduction after taking a new drug.
+
 | Condition                     |    Requirement     |
 | ----------------------------- | :----------------: |
 | Sample size                   | **n ≤ 30** (small) |
@@ -14,6 +16,8 @@ T-test is the opposite of z-test — used when sample size is small and populati
 
 ## Types of T-Test
 
+> **Where to apply:** Testing if a small sample of 15 patients shows significant blood pressure reduction after taking a new drug.
+
 ```
 T-Test
 ├── Independent T-Test  → compare means of two independent groups
@@ -23,6 +27,8 @@ T-Test
 ---
 
 ## Independent T-Test (Two-Sample T-Test)
+
+> **Where to apply:** Surveying 500 randomly selected users to estimate the preferences of a 1-million user base.
 
 ### When to Use
 
@@ -61,6 +67,8 @@ Groups are independent (different students in each group) → Independent t-test
 
 ## Paired T-Test
 
+> **Where to apply:** Testing if a small sample of 15 patients shows significant blood pressure reduction after taking a new drug.
+
 ### When to Use
 
 - The **same group** is measured **twice** — before and after a condition
@@ -96,6 +104,8 @@ Same group, measured twice → Paired t-test
 
 ## Independent vs Paired T-Test
 
+> **Where to apply:** Testing if a small sample of 15 patients shows significant blood pressure reduction after taking a new drug.
+
 | Feature         |  Independent T-Test  |         Paired T-Test          |
 | --------------- | :------------------: | :----------------------------: |
 | Groups          | Two different groups |  Same group, two measurements  |
@@ -108,6 +118,8 @@ Same group, measured twice → Paired t-test
 
 ## Z-Test vs T-Test — When to Use Which
 
+> **Where to apply:** Testing if a large sample (n > 30) of students' test scores significantly differs from the known national average.
+
 | Condition                    |          Test to Use          |
 | ---------------------------- | :---------------------------: |
 | n > 30, σ known              |          **Z-test**           |
@@ -119,6 +131,8 @@ Same group, measured twice → Paired t-test
 ---
 
 ## T-Test Decision Procedure
+
+> **Where to apply:** Testing if a small sample of 15 patients shows significant blood pressure reduction after taking a new drug.
 
 ```
 Step 1: State H₀ and H₁

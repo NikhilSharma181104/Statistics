@@ -20,6 +20,8 @@ The **Z-distribution** is simply the **standard normal distribution** — a norm
 
 ### Z-Score Formula
 
+> **Where to apply:** Detecting credit card fraud by flagging a transaction that is 4 standard deviations higher than a user's normal spending.
+
 ```
       x − μ
 z  = ───────

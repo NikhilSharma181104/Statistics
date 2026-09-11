@@ -23,6 +23,8 @@ Errors in Hypothesis Testing
 
 ## Type I Error (False Positive)
 
+> **Where to apply:** A spam filter incorrectly flagging a crucial work email as spam (False Positive).
+
 **Definition:** Rejecting H₀ when it is actually **true**.
 
 ```
@@ -38,6 +40,8 @@ Result:    Type I Error
 ---
 
 ## Type II Error (False Negative)
+
+> **Where to apply:** A medical test failing to detect a disease that the patient actually has (False Negative).
 
 **Definition:** Failing to reject H₀ when it is actually **false**.
 

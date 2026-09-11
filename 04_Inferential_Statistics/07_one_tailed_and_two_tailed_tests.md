@@ -16,6 +16,8 @@ Hypothesis Tests by Direction
 
 ## One-Tailed Test
 
+> **Where to apply:** Testing specifically if a new manufacturing process reduces defect rates, without caring if it increases them.
+
 ### What is it?
 
 Used when the effect or result is **directional** — we are testing whether a parameter is specifically **greater than** or **less than** a value.
@@ -68,6 +70,8 @@ Only looking in one direction (greater than), so all of α = 0.05 sits in the ri
 ---
 
 ## Two-Tailed Test
+
+> **Where to apply:** Testing if a machine needs recalibration because it is producing parts that are either too big OR too small.
 
 ### What is it?
 

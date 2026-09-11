@@ -2,6 +2,8 @@
 
 ## What is ANOVA?
 
+> **Where to apply:** Comparing the average crop yields of three different types of fertilizer at the same time.
+
 **ANOVA** (Analysis of Variance) is used to compare the means of **more than two groups** simultaneously.
 
 > Z-test and t-test → compare 2 groups max.  
@@ -13,6 +15,8 @@ ANOVA is also called the **F-test** because it computes an **F-statistic** (just
 
 ## When to Use ANOVA
 
+> **Where to apply:** Comparing the average crop yields of three different types of fertilizer at the same time.
+
 | Condition                           |       Use       |
 | ----------------------------------- | :-------------: |
 | Compare 2 groups                    | Z-test / T-test |
@@ -23,6 +27,8 @@ ANOVA is also called the **F-test** because it computes an **F-statistic** (just
 ---
 
 ## Hypotheses in ANOVA
+
+> **Where to apply:** Comparing the average crop yields of three different types of fertilizer at the same time.
 
 ```
 H₀ : μ₁ = μ₂ = μ₃ = ... = μₖ    (all group means are equal)
@@ -41,6 +47,8 @@ The alternate hypothesis has multiple cases — any one of these makes it true:
 
 ## Types of ANOVA
 
+> **Where to apply:** Comparing the average crop yields of three different types of fertilizer at the same time.
+
 ```
 ANOVA
 ├── One-Way ANOVA   → 1 factor variable affecting 1 response variable
@@ -50,6 +58,8 @@ ANOVA
 ---
 
 ## One-Way ANOVA
+
+> **Where to apply:** Comparing the average crop yields of three different types of fertilizer at the same time.
 
 ### What is it?
 
@@ -79,6 +89,8 @@ Samples: Class 1 scores, Class 2 scores, Class 3 scores
 
 ## Two-Way ANOVA
 
+> **Where to apply:** Comparing the average crop yields of three different types of fertilizer at the same time.
+
 ### What is it?
 
 **Two** independent variables (factors) affect one dependent variable (response).
@@ -106,6 +118,8 @@ Both factors are tested simultaneously — you can also detect if there is an **
 ---
 
 ## ANOVA Formula (F-Statistic)
+
+> **Where to apply:** Comparing the average crop yields of three different types of fertilizer at the same time.
 
 ```
         MSB
@@ -153,6 +167,8 @@ Small F  →  Between-group variance ≈ Within-group variance
 ---
 
 ## ANOVA vs Z/T Tests
+
+> **Where to apply:** Comparing the average crop yields of three different types of fertilizer at the same time.
 
 | Feature          | Z-Test / T-Test |       ANOVA        |
 | ---------------- | :-------------: | :----------------: |

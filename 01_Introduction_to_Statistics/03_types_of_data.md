@@ -8,6 +8,8 @@ Data can be categorized in multiple ways based on its **nature**, **structure**,
 
 ### Type 1: Structured vs. Unstructured Data
 
+> **Where to apply:** Customer transaction records stored in an SQL database.
+
 #### Structured Data
 
 - Data that is organized in **rows and columns**
@@ -34,6 +36,8 @@ Data can be categorized in multiple ways based on its **nature**, **structure**,
 ---
 
 ### Type 2: Cross-Sectional vs. Time Series Data
+
+> **Where to apply:** Tracking the daily closing price of a stock over a 5-year period.
 
 #### Cross-Sectional Data
 

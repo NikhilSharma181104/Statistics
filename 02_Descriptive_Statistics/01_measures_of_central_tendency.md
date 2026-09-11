@@ -64,6 +64,8 @@ In such cases, the mean is not a reliable measure.
 
 ## 2. Median
 
+> **Where to apply:** Finding the typical household income in a city where a few billionaires heavily skew the average.
+
 ### Definition
 
 The **median** is the **middle value** of an ordered dataset.
@@ -107,6 +109,8 @@ Median = (5 + 7) / 2 = 6
 
 ### Why Median is Better with Outliers
 
+> **Where to apply:** Finding the typical household income in a city where a few billionaires heavily skew the average.
+
 > Data: 2, 4, 6, 8, 10, 100 → Sorted: 2, 4, **6, 8**, 10, 100
 
 ```
@@ -120,6 +124,8 @@ Mean   = 21.67            ← Skewed by the outlier
 
 ## 3. Mode
 
+> **Where to apply:** Identifying the most frequently sold shoe size in a retail store to optimize inventory.
+
 ### Definition
 
 The **mode** is the value that appears **most frequently** in a dataset.
@@ -130,6 +136,8 @@ The **mode** is the value that appears **most frequently** in a dataset.
 - Numerical variables with **small number of unique values**
 
 ### Types of Mode
+
+> **Where to apply:** Identifying the most frequently sold shoe size in a retail store to optimize inventory.
 
 | Type       | Description                      | Example                                          |
 | ---------- | -------------------------------- | ------------------------------------------------ |

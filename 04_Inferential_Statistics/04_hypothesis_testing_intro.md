@@ -10,6 +10,8 @@ A **hypothesis** is a tentative statement or claim that needs to be proved or di
 
 ## What is Hypothesis Testing?
 
+> **Where to apply:** Scientifically proving whether a new drug actually cures a disease better than a placebo.
+
 **Hypothesis testing** is a statistical method used to evaluate a claim about a population parameter by comparing sample data against that claim.
 
 ```
@@ -47,6 +49,8 @@ Hypothesis Testing
 
 ### Null Hypothesis (H₀)
 
+> **Where to apply:** Assuming a new marketing campaign had NO effect on sales, until proven otherwise by data.
+
 - The **baseline / default statement** you are trying to test
 - States there is **no significant difference or effect**
 - Represented as: **H₀**
@@ -55,6 +59,8 @@ Hypothesis Testing
 > Example: "The sanitizer kills 99% of germs" → H₀: p = 99%
 
 ### Alternate Hypothesis (H₁)
+
+> **Where to apply:** Proving that a new algorithm is statistically faster than the old one.
 
 - The **logical opposite** of the null hypothesis
 - States there **is** a significant difference or effect
@@ -102,6 +108,8 @@ We collect sample data (test the sanitizer), analyze results, then decide:
 ---
 
 ## How Hypothesis Testing Relates to Estimation
+
+> **Where to apply:** Scientifically proving whether a new drug actually cures a disease better than a placebo.
 
 | Concept             | Purpose                                                             |
 | ------------------- | ------------------------------------------------------------------- |

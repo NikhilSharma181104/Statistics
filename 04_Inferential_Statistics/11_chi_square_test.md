@@ -2,6 +2,8 @@
 
 ## What is Chi-Square Test?
 
+> **Where to apply:** Testing if there is a relationship between a customer's gender and their preferred product color.
+
 The **Chi-Square (χ²) test** is used when the data is **categorical** (not numerical). It tests for associations or distributions within categorical variables.
 
 > All tests covered so far (z, t, ANOVA) work on numerical data.  
@@ -10,6 +12,8 @@ The **Chi-Square (χ²) test** is used when the data is **categorical** (not num
 ---
 
 ## Types of Chi-Square Test
+
+> **Where to apply:** Testing if there is a relationship between a customer's gender and their preferred product color.
 
 ```
 Chi-Square Test
@@ -20,6 +24,8 @@ Chi-Square Test
 ---
 
 ## Chi-Square Test for Independence
+
+> **Where to apply:** Testing if there is a relationship between a customer's gender and their preferred product color.
 
 ### When to Use
 
@@ -151,6 +157,8 @@ p-value = 0.0614  ≥  α = 0.05         →  Fail to Reject H₀
 ---
 
 ## Chi-Square Test Formula Summary
+
+> **Where to apply:** Testing if there is a relationship between a customer's gender and their preferred product color.
 
 ```
          (O − E)²

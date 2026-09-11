@@ -19,6 +19,8 @@ Outlier:                              ●  (far from the rest)
 
 ### In a Histogram
 
+> **Where to apply:** Visualizing the distribution of customer ages to see which age bracket forms the bulk of your audience.
+
 - **Right skewed** → Outlier appears as a bar on the far right
 - **Left skewed** → Outlier appears as a bar on the far left
 
@@ -33,6 +35,8 @@ Right Skewed (outlier on right):      Left Skewed (outlier on left):
 ```
 
 ### In a Box Plot
+
+> **Where to apply:** Visually comparing the salary distributions of different departments to quickly spot outliers.
 
 - Data points **beyond the whiskers** are outliers
 - Plotted as individual dots (●)
@@ -73,6 +77,8 @@ Mean = 21.67  ✗ (misleading — not a true center)
 
 ### Method 1: IQR Method (Inter-Quartile Range)
 
+> **Where to apply:** Looking at the difference between the highest and lowest daily temperatures in a given month.
+
 The most common method for detecting outliers statistically.
 
 ```
@@ -92,6 +98,8 @@ Value > (Q3 + 1.5 × IQR)  → Upper Outlier
 ```
 
 ### Method 2: Z-Score Method
+
+> **Where to apply:** Detecting credit card fraud by flagging a transaction that is 4 standard deviations higher than a user's normal spending.
 
 Based on **standard deviations from the mean**. Uses the normal distribution.
 

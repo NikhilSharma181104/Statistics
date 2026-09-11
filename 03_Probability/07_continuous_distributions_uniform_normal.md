@@ -43,6 +43,8 @@ Since every value has the same probability, the PDF is a **flat horizontal line*
 
 ### Mean and Variance
 
+> **Where to apply:** Measuring how widely investment returns fluctuate to assess financial risk.
+
 | Measure  | Formula       |
 | -------- | ------------- |
 | Mean     | (a + b) / 2   |
@@ -93,6 +95,8 @@ f(x)
 
 ## Normal Distribution
 
+> **Where to apply:** Modeling biological measurements like human heights, which naturally form a bell curve.
+
 ### What is it?
 
 A **Normal distribution** (also called **Gaussian distribution**) is a continuous distribution characterized by a **symmetric bell-shaped curve**.
@@ -134,6 +138,8 @@ f(x)
 ```
 
 ### Example: Normal Distribution with μ=50, σ=10
+
+> **Where to apply:** Modeling biological measurements like human heights, which naturally form a bell curve.
 
 ```
 μ - 3σ = 20  |  μ - 2σ = 30  |  μ - σ = 40

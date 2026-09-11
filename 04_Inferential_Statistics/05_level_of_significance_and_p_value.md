@@ -46,6 +46,8 @@ For α = 0.05:
 
 ## P-Value
 
+> **Where to apply:** Determining that the probability of a website redesign increasing clicks purely by chance is only 2%, so the redesign is a success.
+
 ### What is it?
 
 The **p-value** is the probability of obtaining a result **as extreme or more extreme** than what was observed, **assuming H₀ is true**.
@@ -80,6 +82,8 @@ if p-value ≥ α  →  Fail to reject H₀  (not enough evidence)
 
 ## Visualizing p-value on the Distribution
 
+> **Where to apply:** Determining that the probability of a website redesign increasing clicks purely by chance is only 2%, so the redesign is a success.
+
 ```
 For a right-tailed test with observed z = 2.5:
 
@@ -98,6 +102,8 @@ If this shaded area (p-value) is less than α, we reject H₀.
 ---
 
 ## α vs p-value — Key Difference
+
+> **Where to apply:** Determining that the probability of a website redesign increasing clicks purely by chance is only 2%, so the redesign is a success.
 
 | Concept     | What it is                               | Set by         |
 | ----------- | ---------------------------------------- | -------------- |

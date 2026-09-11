@@ -9,6 +9,8 @@ Statistics is broadly divided into two types:
 
 ## 1. Descriptive Statistics
 
+> **Where to apply:** Use this to summarize past quarterly sales data to present to stakeholders.
+
 ### What is it?
 
 Descriptive statistics deals with the **collection, analysis, and interpretation** of data to understand the main features of a dataset.
@@ -22,6 +24,8 @@ Descriptive statistics deals with the **collection, analysis, and interpretation
 - Helps you understand **what is in the data**
 
 ### Tools used in Descriptive Statistics
+
+> **Where to apply:** Use this to summarize past quarterly sales data to present to stakeholders.
 
 | Tool Type          | Examples                                                    |
 | ------------------ | ----------------------------------------------------------- |
@@ -43,6 +47,8 @@ Descriptive statistics deals with the **collection, analysis, and interpretation
 
 ## 2. Inferential Statistics
 
+> **Where to apply:** Use this to predict whether a new website layout will increase overall user engagement based on a small A/B test.
+
 ### What is it?
 
 Inferential statistics uses a **sample** to draw conclusions (inferences) about an entire **population**.
@@ -56,6 +62,8 @@ Inferential statistics uses a **sample** to draw conclusions (inferences) about 
 - Tests **hypotheses**
 
 ### Core Concepts in Inferential Statistics
+
+> **Where to apply:** Use this to predict whether a new website layout will increase overall user engagement based on a small A/B test.
 
 | Concept             | Description                                            |
 | ------------------- | ------------------------------------------------------ |

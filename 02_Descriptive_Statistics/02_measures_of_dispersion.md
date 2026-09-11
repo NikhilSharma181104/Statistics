@@ -35,6 +35,8 @@ Measures of Dispersion
 
 ## 1. Range
 
+> **Where to apply:** Looking at the difference between the highest and lowest daily temperatures in a given month.
+
 ### Definition
 
 The difference between the **maximum** and **minimum** value in the dataset.
@@ -112,6 +114,8 @@ Q3 position = 3(7+1)/4 = 6   → Q3 = 11
 
 ## 3. Percentiles
 
+> **Where to apply:** Determining that a student's test score is in the 90th percentile, meaning they scored better than 90% of the class.
+
 ### Definition
 
 Percentiles divide your data into **100 equal parts**.
@@ -148,6 +152,8 @@ Position = (30/100) × (7+1) = 0.3 × 8 = 2.4
 
 ## 4. Inter-Quartile Range (IQR)
 
+> **Where to apply:** Looking at the difference between the highest and lowest daily temperatures in a given month.
+
 ### Definition
 
 The IQR is the **range of the middle 50% of the data**.
@@ -159,6 +165,8 @@ IQR = Q3 − Q1
 ```
 
 ### Why IQR is Better than Range
+
+> **Where to apply:** Looking at the difference between the highest and lowest daily temperatures in a given month.
 
 - IQR is **not sensitive to outliers**
 - Outliers fall in the extreme ends (below Q1 or above Q3)
@@ -181,6 +189,8 @@ IQR = 11 − 5 = 6
 
 ## 5. Variance
 
+> **Where to apply:** Measuring how widely investment returns fluctuate to assess financial risk.
+
 ### Definition
 
 Variance measures the **average squared deviation of each data point from the mean**.
@@ -199,6 +209,8 @@ where:
 ```
 
 ### Steps to Calculate Variance
+
+> **Where to apply:** Measuring how widely investment returns fluctuate to assess financial risk.
 
 1. Find the **mean** of the dataset
 2. For each value, calculate `(value − mean)²`
@@ -237,6 +249,8 @@ Variance = 82.5 / 10 = 8.25
 
 ## 6. Standard Deviation
 
+> **Where to apply:** Setting quality control limits on a factory floor to see if part sizes are deviating too much from the blueprint.
+
 ### Definition
 
 Standard deviation is the **square root of variance**.
@@ -246,6 +260,8 @@ Standard Deviation (σ) = √Variance = √(Σ(xᵢ − μ)² / n)
 ```
 
 ### Why Standard Deviation is preferred over Variance
+
+> **Where to apply:** Measuring how widely investment returns fluctuate to assess financial risk.
 
 | Aspect           | Variance                 | Standard Deviation         |
 | ---------------- | ------------------------ | -------------------------- |

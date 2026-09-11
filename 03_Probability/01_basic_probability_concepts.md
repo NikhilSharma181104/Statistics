@@ -44,6 +44,8 @@ A **random experiment** is a process whose outcome **cannot be predicted in adva
 
 ## Sample Space
 
+> **Where to apply:** Surveying 500 randomly selected users to estimate the preferences of a 1-million user base.
+
 The **sample space (S)** is the set of **all possible outcomes** of a random experiment.
 
 ### Examples

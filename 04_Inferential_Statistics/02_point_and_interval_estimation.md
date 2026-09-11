@@ -126,6 +126,8 @@ A **Confidence Interval (CI)** is an interval estimate that also tells us **how 
 
 ### Intuition with 100 Samples
 
+> **Where to apply:** Surveying 500 randomly selected users to estimate the preferences of a 1-million user base.
+
 1. Take 100 different samples from the population
 2. Calculate the interval estimate for each
 3. How many of those 100 intervals contain the true population parameter?

@@ -4,6 +4,8 @@
 
 ## Covariance
 
+> **Where to apply:** Measuring how widely investment returns fluctuate to assess financial risk.
+
 ### What is it?
 
 Covariance is a statistic that describes **how two variables change together** — whether they move in the same direction or opposite directions.
@@ -32,6 +34,8 @@ where:
 ```
 
 ### Limitation of Covariance
+
+> **Where to apply:** Measuring how widely investment returns fluctuate to assess financial risk.
 
 - Only tells **direction** (positive/negative) — not the **strength**
 - Value depends on the **scale/units** of the variables
@@ -67,6 +71,8 @@ Correlation measures the **strength AND direction** of the linear relationship b
 | −1.0         | Perfect negative correlation  |
 
 ### Formula (Pearson Correlation Coefficient)
+
+> **Where to apply:** Proving a strong linear relationship between the square footage of a house and its sale price.
 
 ```
 r = Cov(X, Y) / (σₓ × σᵧ)
@@ -129,6 +135,8 @@ Y    ●  ●
 ---
 
 ## Covariance vs Correlation
+
+> **Where to apply:** Measuring how widely investment returns fluctuate to assess financial risk.
 
 | Aspect           | Covariance                  | Correlation           |
 | ---------------- | --------------------------- | --------------------- |

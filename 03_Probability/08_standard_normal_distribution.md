@@ -2,6 +2,8 @@
 
 ## What is Standard Normal Distribution?
 
+> **Where to apply:** Modeling biological measurements like human heights, which naturally form a bell curve.
+
 The **Standard Normal Distribution** (also called **Z-distribution**) is a special type of normal distribution where:
 
 - **Mean (μ) = 0**
@@ -19,6 +21,8 @@ Normal distributions can have any mean and standard deviation (μ=50 σ=10, μ=1
 
 ## The Z-Score
 
+> **Where to apply:** Detecting credit card fraud by flagging a transaction that is 4 standard deviations higher than a user's normal spending.
+
 A **z-score** tells you how many standard deviations a value lies from the mean.
 
 ### Formula
@@ -35,6 +39,8 @@ Where:
 ```
 
 ### Interpreting Z-scores
+
+> **Where to apply:** Detecting credit card fraud by flagging a transaction that is 4 standard deviations higher than a user's normal spending.
 
 | Z-score | Meaning                                       |
 | :-----: | --------------------------------------------- |
@@ -89,6 +95,8 @@ Same bell curve shape, just re-labeled.
 ---
 
 ## Finding Probabilities Using Z-scores
+
+> **Where to apply:** Detecting credit card fraud by flagging a transaction that is 4 standard deviations higher than a user's normal spending.
 
 Once a value is converted to a z-score, you can look up its probability using:
 

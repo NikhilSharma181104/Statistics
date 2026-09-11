@@ -39,6 +39,8 @@ f(x; p) = p^x × (1−p)^(1−x)    where x ∈ {0, 1}
 
 ### Mean and Variance
 
+> **Where to apply:** Measuring how widely investment returns fluctuate to assess financial risk.
+
 | Measure  | Formula   |
 | -------- | --------- |
 | Mean     | p         |
@@ -106,6 +108,8 @@ Where:
 The first part `n! / x!(n-x)!` is the **binomial coefficient** — the number of ways to get x successes in n trials.
 
 ### Mean and Variance
+
+> **Where to apply:** Measuring how widely investment returns fluctuate to assess financial risk.
 
 | Measure  | Formula                   |
 | -------- | ------------------------- |

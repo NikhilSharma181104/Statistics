@@ -4,6 +4,8 @@
 
 ## Population
 
+> **Where to apply:** Analyzing the data of every single registered user on your platform.
+
 ### Definition
 
 A **population** is the **entire group** of individuals or observations that are the subject of a study or research.
@@ -22,6 +24,8 @@ A **population** is the **entire group** of individuals or observations that are
 
 ## Sample
 
+> **Where to apply:** Surveying 500 randomly selected users to estimate the preferences of a 1-million user base.
+
 ### Definition
 
 A **sample** is a **subset of the population** — a smaller group selected from the population on which observations are made.
@@ -39,6 +43,8 @@ A **sample** is a **subset of the population** — a smaller group selected from
 ---
 
 ## Population vs. Sample
+
+> **Where to apply:** Analyzing the data of every single registered user on your platform.
 
 ```
 Population (All 100 people)
@@ -60,6 +66,8 @@ Population (All 100 people)
 ---
 
 ## Why Use a Sample Instead of the Full Population?
+
+> **Where to apply:** Analyzing the data of every single registered user on your platform.
 
 | Reason           | Explanation                                                 |
 | ---------------- | ----------------------------------------------------------- |

@@ -14,6 +14,8 @@ Three main statistical plots: **Histogram**, **Box Plot**, **Scatter Plot**
 
 ## 1. Histogram
 
+> **Where to apply:** Visualizing the distribution of customer ages to see which age bracket forms the bulk of your audience.
+
 ### What is it?
 
 A histogram displays the **distribution of continuous data** by dividing it into intervals called **bins** and showing the **frequency** (count) of data in each bin.
@@ -56,7 +58,11 @@ Frequency
 
 ## Types of Histograms — Based on Skewness
 
+> **Where to apply:** Visualizing the distribution of customer ages to see which age bracket forms the bulk of your audience.
+
 ### 1. Symmetric (Normal Distribution)
+
+> **Where to apply:** Modeling biological measurements like human heights, which naturally form a bell curve.
 
 - Bell-shaped curve
 - Data is **evenly distributed** on both sides of center
@@ -105,6 +111,8 @@ Frequency
 
 ### Summary: Mean vs Median in Skewed Distributions
 
+> **Where to apply:** Finding the typical household income in a city where a few billionaires heavily skew the average.
+
 | Distribution       | Relationship         |
 | ------------------ | -------------------- |
 | Symmetric (Normal) | Mean ≈ Median ≈ Mode |
@@ -115,6 +123,8 @@ Frequency
 
 ## Types of Histograms — Based on Number of Peaks (Modes)
 
+> **Where to apply:** Identifying the most frequently sold shoe size in a retail store to optimize inventory.
+
 | Type       | Description | Peaks |
 | ---------- | ----------- | ----- |
 | Unimodal   | Single peak | 1     |
@@ -124,6 +134,8 @@ Frequency
 ---
 
 ## 2. Box Plot (Whisker Plot)
+
+> **Where to apply:** Visually comparing the salary distributions of different departments to quickly spot outliers.
 
 ### What is it?
 
@@ -140,6 +152,8 @@ A box plot (also called a **whisker plot**) visually shows the **spread** of dat
 | Maximum     | Upper whisker boundary            |
 
 ### Anatomy of a Box Plot
+
+> **Where to apply:** Visually comparing the salary distributions of different departments to quickly spot outliers.
 
 ```
          ┌──────────┐
@@ -168,6 +182,8 @@ Any value **beyond the whiskers** is an **outlier** and plotted as a dot (●).
 
 ### What Box Plot tells you
 
+> **Where to apply:** Visually comparing the salary distributions of different departments to quickly spot outliers.
+
 - **Box** = middle 50% of the data (IQR)
 - **Line in box** = Median
 - **Whiskers** = range of non-outlier data
@@ -182,6 +198,8 @@ Any value **beyond the whiskers** is an **outlier** and plotted as a dot (●).
 ---
 
 ## 3. Scatter Plot
+
+> **Where to apply:** Visualizing the relationship between marketing spend and sales revenue to see if they move together.
 
 ### What is it?
 
@@ -199,6 +217,8 @@ Each point → One observation (joint value of both variables)
 - You look at the **pattern** of dots to understand the relationship
 
 ### Types of Correlation Shown by Scatter Plots
+
+> **Where to apply:** Visualizing the relationship between marketing spend and sales revenue to see if they move together.
 
 #### Positive Correlation
 
@@ -241,6 +261,8 @@ Y    ●  ●
 
 ### Scatter Plot with Regression Line
 
+> **Where to apply:** Visualizing the relationship between marketing spend and sales revenue to see if they move together.
+
 Adding a **regression line** (line of best fit) makes trends easier to see:
 
 - Upward slope → positive correlation
@@ -248,6 +270,8 @@ Adding a **regression line** (line of best fit) makes trends easier to see:
 - Flat/random → no correlation
 
 ### Uses of Scatter Plot
+
+> **Where to apply:** Visualizing the relationship between marketing spend and sales revenue to see if they move together.
 
 - Identify **type of relationship** (positive/negative/none)
 - Identify **outliers** (points far from the main cluster)

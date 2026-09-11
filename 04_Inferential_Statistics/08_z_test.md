@@ -2,6 +2,8 @@
 
 ## When to Use Z-Test
 
+> **Where to apply:** Testing if a large sample (n > 30) of students' test scores significantly differs from the known national average.
+
 | Condition                     |    Requirement     |
 | ----------------------------- | :----------------: |
 | Sample size                   | **n > 30** (large) |
@@ -14,6 +16,8 @@ Use z-test to compare a **sample mean to a population mean**, or to compare **tw
 
 ## Types of Z-Test
 
+> **Where to apply:** Testing if a large sample (n > 30) of students' test scores significantly differs from the known national average.
+
 ```
 Z-Test
 ├── One-Sample Z-Test   → compare single sample mean vs population mean
@@ -23,6 +27,8 @@ Z-Test
 ---
 
 ## One-Sample Z-Test
+
+> **Where to apply:** Surveying 500 randomly selected users to estimate the preferences of a 1-million user base.
 
 ### When to Use
 
@@ -67,6 +73,8 @@ Conclusion: The college sample mean is significantly different from the populati
 
 ## Two-Sample Z-Test
 
+> **Where to apply:** Surveying 500 randomly selected users to estimate the preferences of a 1-million user base.
+
 ### When to Use
 
 - You have **two independent samples**
@@ -101,6 +109,8 @@ Both males and females are **independent groups** — two-sample z-test applies.
 
 ## One-Sample vs Two-Sample
 
+> **Where to apply:** Surveying 500 randomly selected users to estimate the preferences of a 1-million user base.
+
 | Feature          |      One-Sample Z-Test      |   Two-Sample Z-Test   |
 | ---------------- | :-------------------------: | :-------------------: |
 | Number of groups | 1 sample vs population mean | 2 independent samples |
@@ -110,6 +120,8 @@ Both males and females are **independent groups** — two-sample z-test applies.
 ---
 
 ## Z-Test Decision Procedure
+
+> **Where to apply:** Testing if a large sample (n > 30) of students' test scores significantly differs from the known national average.
 
 ```
 Step 1: State H₀ and H₁

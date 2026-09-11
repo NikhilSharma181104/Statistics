@@ -2,6 +2,8 @@
 
 ## What is Inferential Statistics?
 
+> **Where to apply:** Use this to predict whether a new website layout will increase overall user engagement based on a small A/B test.
+
 **Inferential Statistics** is the process of using **sample data** to make **conclusions (inferences) about a larger population**.
 
 > "Using a small sample to predict or estimate characteristics of a large population."
@@ -9,6 +11,8 @@
 ---
 
 ## Relationship with Descriptive Statistics
+
+> **Where to apply:** Use this to summarize past quarterly sales data to present to stakeholders.
 
 ```
 Descriptive Statistics          Inferential Statistics
@@ -42,6 +46,8 @@ This is why sampling techniques (random, stratified, etc.) are so important — 
 
 ## Population Parameter vs Sample Statistics
 
+> **Where to apply:** Analyzing the data of every single registered user on your platform.
+
 These are two key terms in inferential statistics:
 
 | Concept                  | Description                                           |
@@ -68,6 +74,8 @@ We use sample statistics to **estimate** population parameters.
 ---
 
 ## Core Concepts in Inferential Statistics
+
+> **Where to apply:** Use this to predict whether a new website layout will increase overall user engagement based on a small A/B test.
 
 ```
 Inferential Statistics
